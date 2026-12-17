@@ -1,0 +1,22 @@
+{
+  "name": "pi-acp-lean",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Coordinate ACP compaction with confirmed PiDeck request-size recovery.",
+  "repository": "github:QUNIXNG/pi-acp-lean",
+  "keywords": [
+    "pi-package"
+  ],
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "scripts": {
+    "check": "node check.mjs"
+  },
+  "dependencies": {
+    "billion-context-pi-lean": "0.5.2"
+  }
+}
